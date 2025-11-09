@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 900px;
+    padding: 50px;
+    background-color: gray;
+}
+
+.item {
+    width: 40%;
+    height: 200px;
+    vertical-align: top;
+    background-color: #FAF5EF;
+    padding: 30px;
+    font-size:small;
+}
+
+h1 {
+    text-transform: capitalize;
+}
+
+.header {
+    display: flex;
+    gap: 10px;
+}
